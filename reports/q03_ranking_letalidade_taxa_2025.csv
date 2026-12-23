@@ -1,0 +1,30 @@
+posicao,nome,regiao_isp,populacao,letalidade_violenta,taxa_100mil
+1,Itaperuna,Interior,107297,51,47.5
+2,Barra Mansa,Interior,181679,68,37.4
+3,Japeri,Baixada Fluminense,102171,36,35.2
+4,Duque de Caxias,Baixada Fluminense,866225,276,31.9
+5,São João de Meriti,Baixada Fluminense,466503,146,31.3
+6,Cabo Frio,Interior,238438,74,31.0
+7,Itaguaí,Baixada Fluminense,124021,38,30.6
+8,Araruama,Interior,137906,41,29.7
+9,Nova Iguaçu,Baixada Fluminense,843220,250,29.6
+10,Belford Roxo,Baixada Fluminense,518384,148,28.6
+11,São Pedro da Aldeia,Interior,110677,30,27.1
+12,Resende,Interior,137697,32,23.2
+13,Rio de Janeiro,Capital,6730729,1537,22.8
+14,Queimados,Baixada Fluminense,149135,34,22.8
+15,Angra dos Reis,Interior,179142,39,21.8
+16,Itaboraí,Interior,240127,51,21.2
+17,Campos dos Goytacazes,Interior,519259,110,21.2
+18,Volta Redonda,Interior,279971,52,18.6
+19,Magé,Baixada Fluminense,244142,40,16.4
+20,Nilópolis,Baixada Fluminense,155500,25,16.1
+21,Mesquita,Baixada Fluminense,178830,26,14.5
+22,Rio das Ostras,Interior,168455,24,14.2
+23,Teresópolis,Interior,176735,24,13.6
+24,São Gonçalo,Grande Niterói,960196,119,12.4
+25,Niterói,Grande Niterói,516787,60,11.6
+26,Maricá,Grande Niterói,212470,23,10.8
+27,Macaé,Interior,264439,23,8.7
+28,Nova Friburgo,Interior,203417,17,8.4
+29,Petrópolis,Interior,294926,22,7.5

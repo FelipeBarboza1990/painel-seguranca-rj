@@ -1,0 +1,13 @@
+# Ambiente virtual e cache do Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Saídas regeneradas pelo pipeline (python -m src.pipeline)
+data/processed/
+data/*.db
+
+# Segredos (o projeto não usa, mas por garantia)
+.env
